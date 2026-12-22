@@ -1,0 +1,12 @@
+{
+  "name": "blocky-royale",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Game battle royale khối vuông chạy trên trình duyệt, có chơi mạng LAN",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

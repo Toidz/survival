@@ -1,0 +1,14 @@
+# Render Blueprint: New > Blueprint, chọn repo này, Render đọc file này và tạo dịch vụ.
+services:
+  - type: web
+    name: blocky-royale
+    runtime: node
+    plan: free
+    region: singapore   # gần Việt Nam nhất; đổi nếu người chơi ở nơi khác
+    buildCommand: echo "Không có gì để build"
+    startCommand: node server.js
+    healthCheckPath: /healthz
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
